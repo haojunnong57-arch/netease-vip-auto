@@ -1,5 +1,5 @@
-# 2026-11-29T14:05:10Z
-# probe: 
-# selftest: 
-# xray: 2026/11/29 14:03:46 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray.json Format:json} 2026/11/29 14:03:46 [Info] transport/internet/websocket: listening TCP(for WS) on 127.0.0.1:8080 2026/1
-vless://6499aa37-679b-478b-bb8d-c66b9781b5b2@:443?encryption=none&security=tls&sni=&type=ws&host=&path=%2F2u48h6v#gh-box
+# 2026-11-29T22:06:50Z
+# probe: == 普通 GET == http=400 == 带 Upgrade 头 == HTTP/2 400  date: Sun, 29 Nov 2026 22:06:49 GMT content-type: text/plain; charset=utf-8 content-length: 12 sec-websocket-version: 13 cf-ray: a624ebf9ebb0c415-SEA cf-cache-status: DYNAMIC server: cloudflare x-content-type-options: nosniff x-robots-tag: none x-robots-tag: none  
+# selftest: == try 1 == ws-open PASS HTTP/1.1 200 OK rc=0 
+# xray: 2026/11/29 22:06:50 [Info] [758481152] proxy/freedom: connection opened to tcp:example.com:80, local endpoint 10.1.0.223:42824, remote endpoint 104.20.23.154:80 2026/11/29 22:06:50 [Info] [758481152] 
+vless://05e72a89-df7a-47c8-b2f4-926a705799b8@absolute-corresponding-fiscal-areas.trycloudflare.com:443?encryption=none&security=tls&sni=absolute-corresponding-fiscal-areas.trycloudflare.com&type=ws&host=absolute-corresponding-fiscal-areas.trycloudflare.com&path=%2Fl410#gh-box
