@@ -1,5 +1,5 @@
-# 2026-11-28T18:04:26Z
-# probe: == 普通 GET == http=400 == 带 Upgrade 头 == HTTP/2 400  date: Sat, 28 Nov 2026 18:04:26 GMT content-type: text/plain; charset=utf-8 content-length: 12 sec-websocket-version: 13 cf-ray: a61b4b86594b311a-IAD cf-cache-status: DYNAMIC server: cloudflare x-content-type-options: nosniff x-robots-tag: none x-robots-tag: none  
+# 2026-11-29T01:10:25Z
+# probe: == 普通 GET == curl: (7) Failed to connect to conviction-hostels-possibilities-jerry.trycloudflare.com port 443 after 2 ms: Could not connect to server http=000 curl 失败 == 带 Upgrade 头 == HTTP/2 400  date: Sun, 29 Nov 2026 01:10:23 GMT content-type: text/plain; charset=utf-8 content-length: 12 sec-websocket-version: 13 cf-ray: a61dbb78e81df64e-SJC cf-cache-status: DYNAMIC server: c
 # selftest: == try 1 == ws-open PASS HTTP/1.1 200 OK rc=0 
-# xray: 2026/11/28 18:04:26 [Info] [1294634606] proxy/freedom: connection opened to tcp:example.com:80, local endpoint 10.1.0.8:40786, remote endpoint 172.66.147.243:80 2026/11/28 18:04:26 [Info] [1294634606]
-vless://34262b92-d426-4e06-bb70-f03190e95ca8@area-cingular-logical-villas.trycloudflare.com:443?encryption=none&security=tls&sni=area-cingular-logical-villas.trycloudflare.com&type=ws&host=area-cingular-logical-villas.trycloudflare.com&path=%2F7ararb0#gh-box
+# xray: 2026/11/29 01:10:25 [Info] [490978651] proxy/freedom: connection opened to tcp:example.com:80, local endpoint 10.1.0.159:55738, remote endpoint 104.20.23.154:80 2026/11/29 01:10:25 [Info] [490978651] 
+vless://ee7e6d73-c1d6-4c89-abf7-f3eed6ccf5f0@conviction-hostels-possibilities-jerry.trycloudflare.com:443?encryption=none&security=tls&sni=conviction-hostels-possibilities-jerry.trycloudflare.com&type=ws&host=conviction-hostels-possibilities-jerry.trycloudflare.com&path=%2Fgiipp#gh-box
