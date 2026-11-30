@@ -1,5 +1,5 @@
-# 2026-11-30T07:49:25Z
-# probe: 
-# selftest: 
-# xray: 2026/11/30 07:48:01 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray.json Format:json} 2026/11/30 07:48:01 [Info] transport/internet/websocket: listening TCP(for WS) on 127.0.0.1:8080 2026/1
-vless://1a7b3cd2-4e08-469e-b2d1-a724ffaf59f8@:443?encryption=none&security=tls&sni=&type=ws&host=&path=%2Fk776nv4#gh-box
+# 2026-11-30T23:17:46Z
+# probe: == 普通 GET == http=400 == 带 Upgrade 头 == HTTP/2 400  date: Mon, 30 Nov 2026 23:17:42 GMT content-type: text/plain; charset=utf-8 content-length: 12 sec-websocket-version: 13 cf-ray: a62d912e0bf7d74d-PDX cf-cache-status: DYNAMIC server: cloudflare x-content-type-options: nosniff x-robots-tag: none x-robots-tag: none  
+# selftest: == try 1 == ws-open PASS HTTP/1.1 200 OK rc=0 
+# xray: 2026/11/30 23:17:46 [Info] [3427603554] proxy/freedom: connection opened to tcp:example.com:80, local endpoint 10.0.137.162:54886, remote endpoint 104.20.23.154:80 2026/11/30 23:17:46 [Info] [34276035
+vless://376f0abe-5e59-4407-a2e9-e581c60dd87f@snowboard-supplemental-push-gage.trycloudflare.com:443?encryption=none&security=tls&sni=snowboard-supplemental-push-gage.trycloudflare.com&type=ws&host=snowboard-supplemental-push-gage.trycloudflare.com&path=%2F5k8rp#gh-box
