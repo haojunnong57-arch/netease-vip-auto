@@ -1,5 +1,5 @@
-# 2026-12-01T15:44:11Z
-# probe: 
-# selftest: 
-# xray: 2026/12/01 15:42:47 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray.json Format:json} 2026/12/01 15:42:47 [Info] transport/internet/websocket: listening TCP(for WS) on 127.0.0.1:8080 2026/1
-vless://ab30b8a9-e8d9-4ecf-be7d-bf1eea1eb785@:443?encryption=none&security=tls&sni=&type=ws&host=&path=%2F7snk6w#gh-box
+# 2026-12-02T16:02:09Z
+# probe: == 普通 GET == curl: (7) Failed to connect to paid-disciplinary-vector-exterior.trycloudflare.com port 443 after 2 ms: Could not connect to server http=000 curl 失败 == 带 Upgrade 头 == curl: (7) Failed to connect to paid-disciplinary-vector-exterior.trycloudflare.com port 443 after 3 ms: Could not connect to server 
+# selftest: == try 1 == FAIL wserror 
+# xray: 2026/12/02 16:00:54 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray.json Format:json} 2026/12/02 16:00:54 [Info] transport/internet/websocket: listening TCP(for WS) on 127.0.0.1:8080 2026/1
+vless://65dfcbcb-b9bd-45f9-bebe-a0142a7d4fc4@paid-disciplinary-vector-exterior.trycloudflare.com:443?encryption=none&security=tls&sni=paid-disciplinary-vector-exterior.trycloudflare.com&type=ws&host=paid-disciplinary-vector-exterior.trycloudflare.com&path=%2F0xnr#gh-box
