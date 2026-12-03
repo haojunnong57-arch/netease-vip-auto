@@ -1,5 +1,5 @@
-# 2026-12-02T16:02:09Z
-# probe: == 普通 GET == curl: (7) Failed to connect to paid-disciplinary-vector-exterior.trycloudflare.com port 443 after 2 ms: Could not connect to server http=000 curl 失败 == 带 Upgrade 头 == curl: (7) Failed to connect to paid-disciplinary-vector-exterior.trycloudflare.com port 443 after 3 ms: Could not connect to server 
-# selftest: == try 1 == FAIL wserror 
-# xray: 2026/12/02 16:00:54 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray.json Format:json} 2026/12/02 16:00:54 [Info] transport/internet/websocket: listening TCP(for WS) on 127.0.0.1:8080 2026/1
-vless://65dfcbcb-b9bd-45f9-bebe-a0142a7d4fc4@paid-disciplinary-vector-exterior.trycloudflare.com:443?encryption=none&security=tls&sni=paid-disciplinary-vector-exterior.trycloudflare.com&type=ws&host=paid-disciplinary-vector-exterior.trycloudflare.com&path=%2F0xnr#gh-box
+# 2026-12-03T20:31:10Z
+# probe: == 普通 GET == http=400 == 带 Upgrade 头 == HTTP/2 400  date: Thu, 03 Dec 2026 20:31:09 GMT content-type: text/plain; charset=utf-8 content-length: 12 sec-websocket-version: 13 cf-ray: a6455554b971b1e2-IAD cf-cache-status: DYNAMIC server: cloudflare x-content-type-options: nosniff x-robots-tag: none x-robots-tag: none  
+# selftest: == try 1 == ws-open PASS HTTP/1.1 200 OK rc=0 
+# xray: 2026/12/03 20:31:10 [Info] [1866911819] proxy/freedom: connection opened to tcp:example.com:80, local endpoint 10.1.0.170:60544, remote endpoint 172.66.147.243:80 2026/12/03 20:31:10 [Info] [186691181
+vless://132f1193-e5c5-48ac-a923-0396cde946c4@automotive-midwest-toe-dictionary.trycloudflare.com:443?encryption=none&security=tls&sni=automotive-midwest-toe-dictionary.trycloudflare.com&type=ws&host=automotive-midwest-toe-dictionary.trycloudflare.com&path=%2F7f6l9u#gh-box
