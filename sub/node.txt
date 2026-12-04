@@ -1,5 +1,5 @@
-# 2026-12-03T20:31:10Z
-# probe: == 普通 GET == http=400 == 带 Upgrade 头 == HTTP/2 400  date: Thu, 03 Dec 2026 20:31:09 GMT content-type: text/plain; charset=utf-8 content-length: 12 sec-websocket-version: 13 cf-ray: a6455554b971b1e2-IAD cf-cache-status: DYNAMIC server: cloudflare x-content-type-options: nosniff x-robots-tag: none x-robots-tag: none  
+# 2026-12-04T13:21:49Z
+# probe: == 普通 GET == http=400 == 带 Upgrade 头 == HTTP/2 400  date: Fri, 04 Dec 2026 13:21:48 GMT content-type: text/plain; charset=utf-8 content-length: 12 sec-websocket-version: 13 cf-ray: a64b1dc2ecb89173-SEA cf-cache-status: DYNAMIC server: cloudflare x-content-type-options: nosniff x-robots-tag: none x-robots-tag: none  
 # selftest: == try 1 == ws-open PASS HTTP/1.1 200 OK rc=0 
-# xray: 2026/12/03 20:31:10 [Info] [1866911819] proxy/freedom: connection opened to tcp:example.com:80, local endpoint 10.1.0.170:60544, remote endpoint 172.66.147.243:80 2026/12/03 20:31:10 [Info] [186691181
-vless://132f1193-e5c5-48ac-a923-0396cde946c4@automotive-midwest-toe-dictionary.trycloudflare.com:443?encryption=none&security=tls&sni=automotive-midwest-toe-dictionary.trycloudflare.com&type=ws&host=automotive-midwest-toe-dictionary.trycloudflare.com&path=%2F7f6l9u#gh-box
+# xray: 2026/12/04 13:21:49 [Info] [1841627299] proxy/freedom: connection opened to tcp:example.com:80, local endpoint 10.1.0.228:46504, remote endpoint 172.66.147.243:80 2026/12/04 13:21:49 [Info] [184162729
+vless://38415412-a8cc-4414-a243-5dc1079df47f@logan-occupied-realm-maple.trycloudflare.com:443?encryption=none&security=tls&sni=logan-occupied-realm-maple.trycloudflare.com&type=ws&host=logan-occupied-realm-maple.trycloudflare.com&path=%2Fztlea#gh-box
