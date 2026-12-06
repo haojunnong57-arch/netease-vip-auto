@@ -1,5 +1,5 @@
-# 2026-12-06T01:35:44Z
-# probe: == 普通 GET == http=400 == 带 Upgrade 头 == HTTP/2 400  date: Sun, 06 Dec 2026 01:35:43 GMT content-type: text/plain; charset=utf-8 content-length: 12 sec-websocket-version: 13 cf-ray: a6578e3adc2323cc-IAD cf-cache-status: DYNAMIC server: cloudflare x-content-type-options: nosniff x-robots-tag: none x-robots-tag: none  
-# selftest: == try 1 == ws-open PASS HTTP/1.1 200 OK rc=0 
-# xray: 2026/12/06 01:35:44 [Info] [1745712009] proxy/freedom: connection opened to tcp:example.com:80, local endpoint 10.1.0.17:40456, remote endpoint 172.66.147.243:80 2026/12/06 01:35:44 [Info] [1745712009
-vless://c333039b-5574-4ba1-978a-e029dcb99acb@citysearch-jelsoft-daniel-revolution.trycloudflare.com:443?encryption=none&security=tls&sni=citysearch-jelsoft-daniel-revolution.trycloudflare.com&type=ws&host=citysearch-jelsoft-daniel-revolution.trycloudflare.com&path=%2Fv52l0aou#gh-box
+# 2026-12-06T14:18:44Z
+# probe: 
+# selftest: 
+# xray: 2026/12/06 14:17:20 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray.json Format:json} 2026/12/06 14:17:20 [Info] transport/internet/websocket: listening TCP(for WS) on 127.0.0.1:8080 2026/1
+vless://71ed0d24-709b-4bce-be41-56b0ec54e495@:443?encryption=none&security=tls&sni=&type=ws&host=&path=%2F1uws04zw#gh-box
